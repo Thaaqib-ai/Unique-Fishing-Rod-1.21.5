@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "unique_fishing_rods",
+  "version": "${version}",
+  "name": "Unique Fishing Rods",
+  "description": "Independent fishing rod bobbers.",
+  "authors": ["Thaaqib"],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.thaaqib.fishing.UniqueFishingRods"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.5",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
